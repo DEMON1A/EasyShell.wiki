@@ -4,7 +4,7 @@
 * [Creating Your Own Shell Commands][shell-commands]
 
 # Writing Your Code
-* [Syntaxes][syntaxes]
+* [Syntaxes Samples][syntaxes]
 
 [main]: https://github.com/DEMON1A/EasyShell/wiki/What's-Easy%3F
 [write-easy]: https://github.com/DEMON1A/EasyShell/wiki/Writing-Your-First-Easy-Script
