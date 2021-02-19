@@ -13,4 +13,4 @@
 [shell-commands]: https://github.com/DEMON1A/EasyShell/wiki/Creating-Your-Own-Shell-Commands
 [syntaxes]: https://github.com/DEMON1A/EasyShell/wiki/Easy-Syntax-Guide.
 [defining-python-vars]: https://github.com/DEMON1A/EasyShell/wiki/Define-Python-Variables-Inside-Easy
-[defining-easy-var]: https://github.com/DEMON1A/EasyShell/wiki/Define-Easy-Variables
+[defining-easy-vars]: https://github.com/DEMON1A/EasyShell/wiki/Define-Easy-Variables
