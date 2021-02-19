@@ -29,5 +29,5 @@ CALL print,"My name is:",name
 STORE strAge
 CALL str,age
 
-CALL print,"My age is:",age
+CALL print,"My age is:",strAge
 ```
